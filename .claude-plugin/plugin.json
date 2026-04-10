@@ -1,0 +1,17 @@
+{
+  "name": "vastai",
+  "version": "1.0.0",
+  "description": "Vast.ai GPU cloud instance management via vastai CLI",
+  "author": {
+    "name": "axect",
+    "url": "https://github.com/Axect"
+  },
+  "license": "MIT",
+  "keywords": [
+    "vastai",
+    "gpu",
+    "cloud",
+    "instance",
+    "training"
+  ]
+}
